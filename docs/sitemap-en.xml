@@ -45,7 +45,7 @@
   <url><loc>https://northdan.com/en/industries/construction/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://northdan.com/en/industries/accounting/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/industries/distribution/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://northdan.com/en/industries/education/</loc><lastmod>2026-07-31</lastmod></url>
+  <url><loc>https://northdan.com/en/industries/education/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/industries/fitness/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/industries/horeca/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/industries/hr/</loc><lastmod>2026-11-25</lastmod></url>
@@ -110,7 +110,7 @@
   <url><loc>https://northdan.com/en/pricing/ios-app-development-cost/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/pricing/mobile-app-development-cost/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/pricing/web-application-development-cost/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://northdan.com/en/pricing/online-course-platform-cost/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://northdan.com/en/pricing/online-course-platform-cost/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/pricing/saas-platform-development-cost/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/pricing/website-redesign-cost/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/pricing/seo-cost-romania/</loc><lastmod>2026-11-18</lastmod></url>
@@ -374,7 +374,7 @@
   <url><loc>https://northdan.com/en/glossary/payment-processor/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/glossary/prompt-engineering/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/glossary/prompt/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://northdan.com/en/glossary/proof-of-concept/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://northdan.com/en/glossary/proof-of-concept/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/glossary/prototype/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/glossary/proxy/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/glossary/pwa/</loc><lastmod>2026-11-18</lastmod></url>
@@ -471,8 +471,8 @@
   <url><loc>https://northdan.com/en/eu-funding/de-minimis-aid-digitalization-grants/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/choosing-a-software-vendor-funded-project/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-2026/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/open-digitalization-calls-romania/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/eu-funding-calendar-romania-2026/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/open-digitalization-calls-romania/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/eu-funding-calendar-romania-2026/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/rpa-automation-eligible-costs/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/cloud-and-software-licences-eligible-costs/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/cybersecurity-eligible-costs/</loc><lastmod>2026-11-18</lastmod></url>
@@ -486,7 +486,7 @@
   <url><loc>https://northdan.com/en/eu-funding/just-transition-eligible-digital-costs/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-eco-tech-eligible-software-costs/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/start-up-nation-eligible-digital-costs/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/user-training-eligible-cost/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/user-training-eligible-cost/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/ineligible-costs-digitalization-projects/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/business-website-eligible-cost/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/crm-eligible-cost-eu-projects/</loc><lastmod>2026-11-18</lastmod></url>
@@ -495,7 +495,7 @@
   <url><loc>https://northdan.com/en/eu-funding/co-financing-digitalization-project/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/trade-services-programme-2023/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/trade-programme-2026/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/funding-employee-digital-skills/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/funding-employee-digital-skills/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-eligibility/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/software-supply-contract-for-dossier/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/crm-eu-funding/</loc><lastmod>2026-12-08</lastmod></url>
@@ -504,13 +504,13 @@
   <url><loc>https://northdan.com/en/eu-funding/custom-software-development-eligible-cost/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/grant-vs-guaranteed-loan-digitalization/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/digital-europe-programme/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-bucharest-ilfov/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-bucharest-ilfov/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-centru/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-north-east/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-north-west/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-south-east/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-south-muntenia/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-south-west-oltenia/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-south-west-oltenia/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-grants-west/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/reimbursement-documents-software-vendor/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/e-factura-integration-funded-projects/</loc><lastmod>2026-12-09</lastmod></url>
@@ -527,7 +527,7 @@
   <url><loc>https://northdan.com/en/eu-funding/women-entrepreneur-programme/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/funding-process-automation-rpa/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/web-application-grants/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/digitalization-funding-outlook-2027/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/digitalization-funding-outlook-2027/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/digitalization-grants-without-cofinancing/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/retail-digitalization-funding/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/car-workshop-digitalization-funding/</loc><lastmod>2026-12-07</lastmod></url>
@@ -589,11 +589,11 @@
   <url><loc>https://northdan.com/en/eu-funding/pocu-digital-skills-smes/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/pocu-digital-skills-large-companies/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-bucharest-ilfov/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/bucharest-ilfov-advanced-digital-transformation-sme/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/regional-programme-bucharest-ilfov/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/bucharest-ilfov-advanced-digital-transformation-sme/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/regional-programme-bucharest-ilfov/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/centru-sme-digitalization-second-call/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-centru/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/regional-programme-centru/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/regional-programme-centru/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-north-east/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/regional-programme-north-east/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-north-west/</loc><lastmod>2026-12-09</lastmod></url>
@@ -603,8 +603,8 @@
   <url><loc>https://northdan.com/en/eu-funding/regional-programme-south-east/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-competitiveness-call-south-muntenia/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/regional-programme-south-muntenia/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-south-west-oltenia/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://northdan.com/en/eu-funding/regional-programme-south-west-oltenia/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-south-west-oltenia/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://northdan.com/en/eu-funding/regional-programme-south-west-oltenia/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/sme-digitalization-call-west/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/regional-programme-west/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://northdan.com/en/eu-funding/software-vendor-procurement-procedure/</loc><lastmod>2026-11-18</lastmod></url>
