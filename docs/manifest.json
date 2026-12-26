@@ -1,0 +1,15 @@
+{
+  "name": "Northdan Soft",
+  "short_name": "Northdan",
+  "description": "Firmă românească de dezvoltare software: aplicații web și mobile, software la comandă, integrare AI și partea software a proiectelor cu fonduri europene.",
+  "lang": "ro",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1638B8",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
